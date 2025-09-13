@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato Performance Analysis Report</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="bi bi-graph-up-arrow me-2"></i>
+                Zomato Analytics
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#overview">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#analysis">Analysis</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#insights">Insights</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#recommendations">Recommendations</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container text-center text-white">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-4">Zomato Restaurant Performance Analysis</h1>
+                    <p class="lead mb-4">Comprehensive Market Basket Analysis revealing customer behavior patterns and restaurant performance metrics</p>
+                    <a href="#overview" class="btn btn-light btn-lg">
+                        <i class="bi bi-arrow-down-circle me-2"></i>
+                        Explore Analysis
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold text-danger">Analysis Overview</h2>
+                    <p class="lead text-muted">Understanding restaurant attributes and customer preferences through data science</p>
+                </div>
+            </div>
+            
+            <div class="row g-4 mb-5">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-database-fill-gear text-danger display-6 mb-3"></i>
+                            <h5 class="card-title">Data Processing</h5>
+                            <p class="card-text">Cleaned and processed 148 restaurant records with comprehensive attribute analysis</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-graph-up text-danger display-6 mb-3"></i>
+                            <h5 class="card-title">Association Rules</h5>
+                            <p class="card-text">Applied Apriori algorithm to discover patterns in restaurant features and customer preferences</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-bullseye text-danger display-6 mb-3"></i>
+                            <h5 class="card-title">Business Insights</h5>
+                            <p class="card-text">Generated actionable insights for restaurant optimization and customer satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-danger text-white">
+                            <h5 class="mb-0"><i class="bi bi-pie-chart me-2"></i>Key Statistics</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="row text-center">
+                                <div class="col-4">
+                                    <h3 class="text-danger">148</h3>
+                                    <p class="mb-0">Restaurants</p>
+                                </div>
+                                <div class="col-4">
+                                    <h3 class="text-danger">₹418</h3>
+                                    <p class="mb-0">Avg. Cost</p>
+                                </div>
+                                <div class="col-4">
+                                    <h3 class="text-danger">3.7</h3>
+                                    <p class="mb-0">Avg. Rating</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-danger text-white">
+                            <h5 class="mb-0"><i class="bi bi-gear me-2"></i>Analysis Features</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled">
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Online Ordering Capability</li>
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Table Booking Options</li>
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Rating Categories</li>
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Cost Classifications</li>
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Restaurant Types</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analysis Section -->
+    <section id="analysis" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold text-danger">Market Basket Analysis Results</h2>
+                    <p class="lead text-muted">Discovering patterns in restaurant attributes using association rule mining</p>
+                </div>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-lg-6">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-danger text-white">
+                            <h5 class="mb-0"><i class="bi bi-diagram-3 me-2"></i>Feature Distribution</h5>
+                        </div>
+                        <div class="card-body">
+                            <canvas id="featureChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-danger text-white">
+                            <h5 class="mb-0"><i class="bi bi-bar-chart me-2"></i>Cost vs Rating Analysis</h5>
+                        </div>
+                        <div class="card-body">
+                            <canvas id="costRatingChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-danger text-white">
+                            <h5 class="mb-0"><i class="bi bi-arrow-repeat me-2"></i>Association Rules Visualization</h5>
+                        </div>
+                        <div class="card-body">
+                            <canvas id="associationChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights Section -->
+    <section id="insights" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold text-danger">Key Insights</h2>
+                    <p class="lead text-muted">Data-driven discoveries from the association rule analysis</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="insight-card">
+                        <div class="insight-icon">
+                            <i class="bi bi-phone text-success"></i>
+                        </div>
+                        <h4>Online Ordering Trends</h4>
+                        <p>39.2% of restaurants offer online ordering, showing digital adoption in the food service industry.</p>
+                        <div class="progress">
+                            <div class="progress-bar bg-success" style="width: 39.2%"></div>
+                        </div>
+                        <small class="text-muted">39.2% adoption rate</small>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="insight-card">
+                        <div class="insight-icon">
+                            <i class="bi bi-calendar-check text-warning"></i>
+                        </div>
+                        <h4>Table Booking</h4>
+                        <p>Only 5.4% of restaurants provide table booking services, indicating a significant opportunity for improvement.</p>
+                        <div class="progress">
+                            <div class="progress-bar bg-warning" style="width: 5.4%"></div>
+                        </div>
+                        <small class="text-muted">5.4% availability</small>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="insight-card">
+                        <div class="insight-icon">
+                            <i class="bi bi-cup-hot text-info"></i>
+                        </div>
+                        <h4>Restaurant Categories</h4>
+                        <p>Cafes represent 15.5% of establishments, showing diverse dining preferences in the market.</p>
+                        <div class="progress">
+                            <div class="progress-bar bg-info" style="width: 15.5%"></div>
+                        </div>
+                        <small class="text-muted">15.5% market share</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-lg-12">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-danger text-white">
+                            <h5 class="mb-0"><i class="bi bi-lightbulb me-2"></i>Top Association Rules</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+                                    <thead>
+                                        <tr>
+                                            <th>Rule</th>
+                                            <th>Support</th>
+                                            <th>Confidence</th>
+                                            <th>Lift</th>
+                                            <th>Interpretation</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>High Rating + Medium Cost → Online Order</td>
+                                            <td>0.074</td>
+                                            <td>0.917</td>
+                                            <td>2.34</td>
+                                            <td class="text-success">Strong association: High-rated, moderately priced restaurants tend to offer online ordering</td>
+                                        </tr>
+                                        <tr>
+                                            <td>High Rating → Medium Cost + Online Order</td>
+                                            <td>0.074</td>
+                                            <td>0.458</td>
+                                            <td>2.34</td>
+                                            <td class="text-info">Moderate association: High-rated restaurants often have medium pricing with online ordering</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Cafes → Medium Cost + Online Order</td>
+                                            <td>0.068</td>
+                                            <td>0.435</td>
+                                            <td>2.22</td>
+                                            <td class="text-warning">Cafes frequently combine moderate pricing with online ordering capabilities</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section id="recommendations" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold text-danger">Strategic Recommendations</h2>
+                    <p class="lead text-muted">Actionable insights for restaurant optimization</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card recommendation-card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="recommendation-icon me-3">
+                                    <i class="bi bi-phone-vibrate text-primary"></i>
+                                </div>
+                                <h4 class="mb-0">Digital Transformation</h4>
+                            </div>
+                            <p class="mb-3">Invest in online ordering platforms to increase customer reach and convenience. Our analysis shows strong correlation between online ordering and higher ratings.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="bi bi-check2 text-success me-2"></i>Implement user-friendly mobile apps</li>
+                                <li><i class="bi bi-check2 text-success me-2"></i>Integrate with popular delivery platforms</li>
+                                <li><i class="bi bi-check2 text-success me-2"></i>Optimize for seamless ordering experience</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card recommendation-card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="recommendation-icon me-3">
+                                    <i class="bi bi-calendar2-check text-warning"></i>
+                                </div>
+                                <h4 class="mb-0">Reservation Systems</h4>
+                            </div>
+                            <p class="mb-3">Enhance table booking capabilities as only 5.4% of restaurants currently offer this service, representing a significant market opportunity.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="bi bi-check2 text-success me-2"></i>Implement digital reservation systems</li>
+                                <li><i class="bi bi-check2 text-success me-2"></i>Offer flexible booking options</li>
+                                <li><i class="bi bi-check2 text-success me-2"></i>Integrate with customer loyalty programs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card recommendation-card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="recommendation-icon me-3">
+                                    <i class="bi bi-star-fill text-success"></i>
+                                </div>
+                                <h4 class="mb-0">Quality Enhancement</h4>
+                            </div>
+                            <p class="mb-3">Focus on maintaining high ratings while keeping costs reasonable. Our data shows strong association between high ratings and medium cost ranges.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="bi bi-check2 text-success me-2"></i>Implement quality control measures</li>
+                                <li><i class="bi bi-check2 text-success me-2"></i>Regular customer feedback collection</li>
+                                <li><i class="bi bi-check2 text-success me-2"></i>Staff training for service excellence</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card recommendation-card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="recommendation-icon me-3">
+                                    <i class="bi bi-currency-rupee text-info"></i>
+                                </div>
+                                <h4 class="mb-0">Pricing Strategy</h4>
+                            </div>
+                            <p class="mb-3">Optimize pricing strategies within the medium cost range (₹300-600) to balance affordability with profitability.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="bi bi-check2 text-success me-2"></i>Competitive pricing analysis</li>
+                                <li><i class="bi bi-check2 text-success me-2"></i>Value-based menu engineering</li>
+                                <li><i class="bi bi-check2 text-success me-2"></i>Seasonal promotional strategies</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Visualization Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold text-danger">Performance Metrics</h2>
+                    <p class="lead text-muted">Visual representation of key performance indicators</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="bi bi-trophy-fill text-warning"></i>
+                        </div>
+                        <h3>Top Performer</h3>
+                        <p class="metric-value">Empire Restaurant</p>
+                        <p class="text-muted">4,884 votes • 4.4/5 rating</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="bi bi-graph-up-arrow text-success"></i>
+                        </div>
+                        <h3>Growth Opportunity</h3>
+                        <p class="metric-value">Table Booking</p>
+                        <p class="text-muted">94.6% market potential</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="bi bi-bullseye text-info"></i>
+                        </div>
+                        <h3>Sweet Spot</h3>
+                        <p class="metric-value">₹300-600</p>
+                        <p class="text-muted">Optimal pricing range</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h5>Zomato Performance Analysis</h5>
+                    <p class="mb-0">Comprehensive market basket analysis for restaurant optimization</p>
+                </div>
+                <div class="col-lg-6 text-end">
+                    <p class="mb-0">Generated using advanced data science techniques</p>
+                    <small class="text-muted">Association Rule Mining • Apriori Algorithm • Statistical Analysis</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
